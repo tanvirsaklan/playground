@@ -98,4 +98,6 @@ plt.text(5.5, 800, 'Cementite (Fe$_3$C)', fontsize=10, bbox=dict(facecolor='whit
 
 plt.legend(loc='upper right', fontsize=9)
 plt.tight_layout()
-plt.show()
+# plt.show()
+
+plt.savefig("out.png", dpi=150)
