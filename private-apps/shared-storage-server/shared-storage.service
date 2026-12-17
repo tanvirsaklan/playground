@@ -1,0 +1,13 @@
+[Unit]
+Description=Shared storage file drop
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=CHANGE_ME
+ExecStart=/usr/local/bin/shared-storage-server
+Restart=on-failure
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target
