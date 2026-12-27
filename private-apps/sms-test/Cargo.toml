@@ -1,0 +1,10 @@
+[package]
+name = "sms-test"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+dotenvy = "0.15.7"
+rustmimsms = "0.1.0"
+tokio = "1.55.0"
